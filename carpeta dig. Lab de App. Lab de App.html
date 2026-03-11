@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carpeta Digital - Benjamin Mollier</title>
+    <style>
+        /* Fondo con degradado animado */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif; /* Si no tenés la fuente, usa sans-serif */
+            background: linear-gradient(-45deg, #00c6ff, #0072ff, #2af598, #009efd);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #2d3436;
+        }
+
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Tarjeta principal */
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px); /* Efecto de vidrio esmerilado */
+            padding: 50px;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            text-align: center;
+            max-width: 700px;
+            width: 90%;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .materia-tag {
+            background: #0072ff;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        .carpeta-digital {
+            font-size: 4.5rem; /* ¡Bien grande! */
+            font-weight: 900;
+            margin: 10px 0;
+            background: linear-gradient(to right, #0072ff, #2af598);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+            line-height: 1;
+        }
+
+        .materia-nombre {
+            font-size: 1.5rem;
+            color: #555;
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        /* Contenedor de datos */
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            text-align: left;
+            border-top: 1px solid #ddd;
+            padding-top: 30px;
+            margin-bottom: 40px;
+        }
+
+        .info-item b {
+            display: block;
+            color: #0072ff;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+        }
+
+        .info-item p {
+            font-size: 1.2rem;
+            margin: 5px 0;
+            font-weight: 600;
+        }
+
+        /* Botón de acción */
+        .btn-enter {
+            background: linear-gradient(to right, #0072ff, #00c6ff);
+            color: white;
+            padding: 18px 45px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            box-shadow: 0 10px 20px rgba(0, 114, 255, 0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: inline-block;
+        }
+
+        .btn-enter:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 25px rgba(0, 114, 255, 0.4);
+        }
+
+        /* Responsivo para celulares */
+        @media (max-width: 600px) {
+            .carpeta-digital { font-size: 2.5rem; }
+            .info-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <span class="materia-tag">Laboratorio de Aplicaciones</span>
+        
+        <h1 class="carpeta-digital">Carpeta<br>Digital</h1>
+        
+        <div class="info-grid">
+            <div class="info-item">
+                <b>Alumno</b>
+                <p>Benjamin Mollier</p>
+            </div>
+            <div class="info-item">
+                <b>Curso</b>
+                <p>5°I</p>
+            </div>
+            <div class="info-item" style="grid-column: span 2;">
+                <b>Profesoras</b>
+                <p>L. Genta & S. Raymundo</p>
+            </div>
+        </div>
+
+        <a href="indice.html" class="btn-enter">Explorar Contenido</a>
+    </div>
+
+</body>
+</html>

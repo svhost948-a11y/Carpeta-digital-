@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Índice - Laboratorio de Aplicaciones</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e9ecef;
+            padding: 40px 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .btn-volver {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #0056b3;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        .btn-volver:hover { text-decoration: underline; }
+        
+        .header {
+            background-color: #0056b3;
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .header h1 { font-size: 2rem; margin-bottom: 10px; }
+        
+        .lista-trabajos {
+            list-style: none;
+        }
+        .trabajo-item {
+            background: white;
+            margin-bottom: 15px;
+            padding: 20px 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-left: 5px solid #28a745;
+        }
+        .trabajo-titulo {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #222;
+        }
+        .btn-ver {
+            padding: 10px 20px;
+            background-color: #28a745;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .btn-ver:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <a href="index.html" class="btn-volver">← Volver a la Portada</a>
+        
+        <div class="header">
+            <h1>Índice de Trabajos Prácticos</h1>
+            <p>Laboratorio de Aplicaciones | Benjamin Mollier</p>
+        </div>
+
+        <ul class="lista-trabajos">
+            <li class="trabajo-item">
+                <span class="trabajo-titulo">Trabajo Práctico N° 1</span>
+                <a href="#" class="btn-ver">Ver Trabajo</a>
+            </li>
+            
+            <li class="trabajo-item">
+                <span class="trabajo-titulo">Trabajo Práctico N° 2</span>
+                <a href="#" class="btn-ver">Ver Trabajo</a>
+            </li>
+            
+            <li class="trabajo-item" style="border-left-color: #6c757d;">
+                <span class="trabajo-titulo" style="color: #6c757d;">Próximo Trabajo...</span>
+            </li>
+        </ul>
+    </div>
+
+</body>
+</html>
